@@ -1,0 +1,11 @@
+# Phase 1 — Roboflow inference server version (finger_detect.py)
+opencv-python
+inference-sdk
+inference-cli
+python-dotenv
+
+# Phase 1 — YOLOv8 local version (object_detect_yolov8.py)
+ultralytics
+
+# Phase 2 (Arduino serial)
+# pyserial
